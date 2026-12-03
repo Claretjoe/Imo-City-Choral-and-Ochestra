@@ -38,7 +38,7 @@ function Navbar() {
           <img src={logo} alt="IMO HORAL official logo" />
           <div className="brand-text">
             <h2>IMO CITY CHORAL <br/> AND OCHESTRA</h2>
-            <span>A Non-Denominational Musical Ensemble</span>
+            <span>Sing for joy</span>
           </div>
         </Link>
 
