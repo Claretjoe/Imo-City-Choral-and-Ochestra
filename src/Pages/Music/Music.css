@@ -1,0 +1,47 @@
+
+.music-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.music-card {
+  text-align: center;
+  padding: 45px 28px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.music-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 30px rgba(75, 8, 122, 0.09);
+  border-color: var(--purple);
+}
+
+.music-icon {
+  width: 75px;
+  height: 75px;
+  border-radius: 50%;
+  background: var(--purple-light);
+  color: var(--purple);
+  display: grid;
+  place-items: center;
+  margin: 0 auto 22px;
+}
+
+.music-card h3 {
+  font-size: 23px;
+  margin-bottom: 13px;
+}
+
+.music-card p {
+  color: var(--grey);
+  font-size: 14px;
+}
+
+@media (max-width: 750px) {
+  .music-cards {
+    grid-template-columns: 1fr;
+  }
+}

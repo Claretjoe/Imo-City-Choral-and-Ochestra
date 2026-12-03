@@ -1,0 +1,52 @@
+
+.events-container {
+  max-width: 900px;
+}
+
+.empty-events {
+  text-align: center;
+  padding: 55px 25px;
+  background: var(--purple-light);
+  border-radius: 10px;
+}
+
+.empty-event-icon {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: var(--white);
+  color: var(--purple);
+  display: grid;
+  place-items: center;
+  margin: 0 auto 20px;
+}
+
+.empty-events h3 {
+  font-size: 24px;
+  margin-bottom: 12px;
+}
+
+.empty-events p {
+  color: var(--grey);
+  margin-bottom: 25px;
+}
+
+.events-note {
+  text-align: center;
+  padding: 60px 20px;
+  background: var(--purple-dark);
+  color: var(--white);
+}
+
+.events-note svg {
+  margin-bottom: 15px;
+}
+
+.events-note h2 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.events-note p {
+  color: #e9ddef;
+}

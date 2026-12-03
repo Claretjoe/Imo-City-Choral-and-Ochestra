@@ -1,0 +1,102 @@
+
+.join-grid {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 55px;
+  align-items: start;
+}
+
+.join-intro > svg {
+  color: var(--purple);
+  margin-bottom: 20px;
+}
+
+.join-intro h2 {
+  font-size: 35px;
+  margin-bottom: 18px;
+}
+
+.join-intro > p {
+  color: var(--grey);
+  margin-bottom: 15px;
+}
+
+.join-note {
+  margin-top: 30px;
+  padding: 22px;
+  background: var(--purple-light);
+  border-left: 4px solid var(--purple);
+}
+
+.join-note strong {
+  color: var(--purple);
+}
+
+.join-note p {
+  color: var(--grey);
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+.join-form {
+  padding: 35px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.04);
+}
+
+.join-form h2 {
+  font-size: 27px;
+  margin-bottom: 8px;
+}
+
+.join-form > p {
+  color: var(--grey);
+  font-size: 13px;
+  margin-bottom: 25px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 19px;
+}
+
+.form-group label {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  outline: none;
+  background: var(--white);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: var(--purple);
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+@media (max-width: 800px) {
+  .join-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 500px) {
+  .join-form {
+    padding: 22px 17px;
+  }
+}
