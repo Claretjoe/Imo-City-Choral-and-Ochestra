@@ -3,7 +3,7 @@ import { useState } from 'react';
 import { Link, NavLink } from 'react-router-dom';
 import { Menu, X, Mail } from 'lucide-react';
 import logo from '../../assets/logo.jpeg';
-import './Navbar.css';
+import './NavBar.css';
 
 function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
